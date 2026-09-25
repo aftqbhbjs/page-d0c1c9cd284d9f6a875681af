@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.skihbhg.cn/sitemap.xml
